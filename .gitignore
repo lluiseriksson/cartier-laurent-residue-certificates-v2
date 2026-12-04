@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.olean
+*.ilean
+*.aux
+*.log
+*.out
+paper/cartier_v2.pdf
+paper/figures/*.png
